@@ -17,7 +17,7 @@ visitors = visitors + 200;
 console.log(visitors);
 ```
 
-Right-click `app.js` and select **Run**.
+Select **Run**.
 
 Expected output:
 
