@@ -11,6 +11,7 @@ A practical recap for digital analysts: HTML, CSS and basic JavaScript.
 5. [JavaScript: operators](05-javascript-operators.md)
 6. [JavaScript: campaign calculations](06-javascript-calculations.md)
 7. [Independent exercises](07-exercises.md)
+8. [Reference Repository](https://github.com/tingzhb/recap-project)
 
 ## How to work
 
