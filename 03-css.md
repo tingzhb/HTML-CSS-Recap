@@ -4,7 +4,7 @@ CSS controls the appearance of HTML elements.
 
 ## Connect CSS to HTML
 
-Add this inside the `head` of your existing `index.html`:
+If not already connected, add this inside the `head` of your existing `index.html`:
 
 ```html
 <link rel="stylesheet" href="css/style.css">
