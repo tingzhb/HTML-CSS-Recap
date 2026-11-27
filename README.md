@@ -16,4 +16,4 @@ A practical recap for digital analysts: HTML, CSS and basic JavaScript.
 
 Create your own HTML5 Boilerplate project in WebStorm. Follow the examples in order, type the code yourself and experiment with the values. Use one project for the guided recap and create a new project for the independent exercise.
 
-HTML and CSS are viewed in the browser. JavaScript is run separately using Node.js in WebStorm. No connection between JavaScript and HTML is required.
+HTML and CSS are viewed in WebStorm or browser. JavaScript is run separately using Node.js in WebStorm. No connection between JavaScript and HTML is required.
