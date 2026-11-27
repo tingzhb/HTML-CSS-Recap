@@ -37,6 +37,4 @@ If Node.js is missing, install the LTS version from [nodejs.org](https://nodejs.
 - CSS: save the file and refresh the browser if necessary.
 - JavaScript: right-click `js/app.js` and select **Run**, or use `node js/app.js` in the terminal from the project root.
 
-For this lesson, remove or comment out the script tag referencing `js/app.js` in `index.html` if one exists. We will run JavaScript independently with Node.js.
-
 [Next: HTML](02-html.md)
